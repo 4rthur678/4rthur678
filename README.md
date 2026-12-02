@@ -2,33 +2,36 @@
 
 # Arthur 👋 | Cybersecurity & Python Engineering
 
-**Focado em Análise de Código Python, Debugging de Sistemas, Hardening Windows e Defesa Cibernética (Blue Team / EDR).**
+**Focused on Python Code Analysis, System Debugging, Windows Hardening, and Defensive Cybersecurity (Blue Team / EDR).**
 
 
----
-
-### 🧠 Competências Técnicas & Domínio em Cyber
-
-* **Análise de Código & Debugging (Python):** Leitura estrutural de código-fonte, rastreamento e resolução de bugs em APIs, validação de segurança de rotas (prevenção contra injeção de comandos e vazamento de dados), revisão de integridade e refatoração de motores de execução.
-* **Hardening & Engenharia de Políticas Windows:** Domínio prático de endurecimento de sistema operacional via Registro (`HKLM`), modelos administrativos **ADMX**, perfis **OMA-URI / CSP**, **Windows Defender ASR** (*Attack Surface Reduction*), **BitLocker**, **AppLocker / WDAC** e regras avançadas de **Firewall**.
-* **Operações Defensivas (SOC & EDR):** Análise de *Event Logs* (`Security 4625`, `Defender`, `PowerShell`), detecção de força bruta, monitoramento de conexões TCP/processos (`psutil`), verificação de integridade de arquivos via hash (**SHA-256**), contenção automatizada (**SOAR**) e protocolos de privacidade operacional (**OPSEC**).
-* **Arquitetura Local-First & Automação:** Construção de sistemas defensivos 100% locais em **Python (`FastAPI`)**, **PowerShell** e **WMI**, eliminando dependências de nuvem externa para máxima privacidade e controle.
+</div>
 
 ---
 
-### 🚀 Projeto Principal
+### 🧠 Technical Skills & Cybersecurity Expertise
 
-#### 🛡️ https://github.com/4rthur678/EndpointGuard-Admin-Center
-Plataforma local de gestão de endpoints, auditoria de segurança e resposta ativa a incidentes para Windows 10/11:
-* **Motor Real de Sistema:** 98 endpoints auditados integrados diretamente aos serviços nativos do Windows (Defender ASR, Firewall, BitLocker, ADMX e OMA-URI/CSP).
-* **Threat Monitor (SOC) & Contenção:** Monitoramento de eventos críticos em tempo real, detecção de anomalias, isolamento de rede e higienização segura.
-* **Interface Tática J.A.R.V.I.S. HUD:** Painel holográfico em tempo real com telemetria de sistema e comandos determinísticos locais.
+* **Python Code Analysis & Debugging:** Structural source code auditing, API bug tracking and resolution, route security validation (preventing command injection and data leaks), integrity checks, and execution engine refactoring.
+* **Windows Hardening & Policy Engineering:** Hands-on OS hardening via Windows Registry (`HKLM`), **ADMX** Administrative Templates, custom **OMA-URI / CSP** profiles, **Windows Defender ASR** (*Attack Surface Reduction*), **BitLocker**, **AppLocker / WDAC**, and advanced **Firewall** rulesets.
+* **Defensive Operations (SOC & EDR):** Windows Event Log analysis (`Security 4625`, `Defender`, `PowerShell`), brute-force detection, active TCP/process connection monitoring (`psutil`), file integrity verification via **SHA-256** hashing, automated containment (**SOAR**), and Operational Security (**OPSEC**) protocols.
+* **Local-First Architecture & Automation:** Building 100% local defensive tools using **Python (`FastAPI`)**, **PowerShell**, and **WMI**, eliminating external cloud dependencies for maximum privacy and control.
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### 🚀 Featured Project
+
+#### 🛡️ https://github.com/4rthur678/EndpointGuard-Admin-Center:
+Local endpoint management, security auditing, and active incident response platform for Windows 10/11:
+* **Real System Execution Engine:** 98 audited endpoints integrated directly with native Windows services (Defender ASR, Firewall, BitLocker, ADMX, and OMA-URI/CSP).
+* **Threat Monitor (SOC) & Containment:** Real-time critical event monitoring, anomaly detection, network isolation, and secure artifact sanitization.
+* **Tactical J.A.R.V.I.S. HUD Interface:** Real-time holographic telemetry dashboard with deterministic local command execution.
+
+---
+
+### 🛠️ Tech Stack & Tools
 
 `Python 3` • `FastAPI` • `PowerShell` • `Windows Registry / ADMX / CSP` • `Windows Defender ASR` • `SQLite` • `Git / GitHub` • `HTML5 / JavaScript`
 
 ---
+
 
