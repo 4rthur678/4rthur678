@@ -4,11 +4,6 @@
 
 **Focado em Análise de Código Python, Debugging de Sistemas, Hardening Windows e Defesa Cibernética (Blue Team / EDR).**
 
-[![GitHub](https://shields.io)](https://github.com)
-![Cybersecurity](https://shields.io)
-![Python](https://shields.io)
-
-</div>
 
 ---
 
@@ -23,7 +18,7 @@
 
 ### 🚀 Projeto Principal
 
-#### 🛡️ [EndpointGuard Admin Center + EDR & J.A.R.V.I.S. HUD](https://github.com/EndpointGuard-Admin-Center)
+#### 🛡️ https://github.com/4rthur678/EndpointGuard-Admin-Center
 Plataforma local de gestão de endpoints, auditoria de segurança e resposta ativa a incidentes para Windows 10/11:
 * **Motor Real de Sistema:** 98 endpoints auditados integrados diretamente aos serviços nativos do Windows (Defender ASR, Firewall, BitLocker, ADMX e OMA-URI/CSP).
 * **Threat Monitor (SOC) & Contenção:** Monitoramento de eventos críticos em tempo real, detecção de anomalias, isolamento de rede e higienização segura.
@@ -37,11 +32,3 @@ Plataforma local de gestão de endpoints, auditoria de segurança e resposta ati
 
 ---
 
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-
-<img height="165" src="https://vercel.app" />
-<img height="165" src="https://vercel.app" />
-
-</div>
